@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "id": "easyentityinfo",
+  "version": "1.0.0",
+  "name": "Easy Entity Info",
+  "description": "Displays useful information of the entity you are looking at, such as health, held items, and more, in a customizable HUD overlay.",
+  "authors": [
+    "Kacov_"
+  ],
+  "contact": {
+    "sources": "https://github.com/kacov/easyentityinfo"
+  },
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "kacov.easyentityinfo.EasyEntityInfo"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.15.0",
+    "minecraft": "1.21.x",
+    "fabric-api": "*"
+  },
+  "recommends": {
+    "fabric-api": "*"
+  },
+  "icon": "assets/easyentityinfo/icon.png"
+}
